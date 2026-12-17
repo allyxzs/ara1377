@@ -1,0 +1,17 @@
+{
+  "name": "ara1377-folklore-archive",
+  "version": "1.0.0",
+  "description": "Folklore Archive (Arquivo de Folclore): local preservation readiness for folklore records \u2014 metadata, checksums, duplicates. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
