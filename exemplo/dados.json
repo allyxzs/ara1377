@@ -1,0 +1,52 @@
+{
+  "records": [
+    {
+      "id": "FOLK-001",
+      "title": "River Serpent Interview",
+      "year": 1987,
+      "media": "audio",
+      "fields_present": 8,
+      "checksum": true
+    },
+    {
+      "id": "FOLK-002",
+      "title": "Forest Guardian Songs",
+      "year": 1994,
+      "media": "audio",
+      "fields_present": 7,
+      "checksum": true
+    },
+    {
+      "id": "FOLK-003",
+      "title": "river serpent interview",
+      "year": 1987,
+      "media": "audio",
+      "fields_present": 5,
+      "checksum": false
+    },
+    {
+      "id": "FOLK-004",
+      "title": "Drought Procession Photos",
+      "year": 1962,
+      "media": "photo",
+      "fields_present": 4,
+      "checksum": false
+    },
+    {
+      "id": "FOLK-005",
+      "title": "Pampas Ghost Light Notes",
+      "year": 2008,
+      "media": "text",
+      "fields_present": 8,
+      "checksum": true
+    },
+    {
+      "id": "FOLK-006",
+      "title": "Unlabelled Reel 12",
+      "year": 0,
+      "media": "film",
+      "fields_present": 1,
+      "checksum": false
+    }
+  ]
+}
